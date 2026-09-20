@@ -1,0 +1,11 @@
+header:
+    version: 16
+    includes:
+        - kas/machines/raspberrypi-armv8.yaml
+        - kas/with-lxc-next.yaml
+        - kas/bsp-base.yaml
+        - kas/scarthgap.yaml
+        - kas/clinnecthub.yaml
+
+target:
+- clinnect-minimal
